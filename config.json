@@ -27,12 +27,12 @@
     "url": "https://drive.google.com/uc?export=download&id=1xDXL1fm00Tyi5C465N-xbD205J8W9j4P"
   },
   "youtube_module": {
-    "enabled": true,
+    "enabled": false,
     "home_url": "https://m.youtube.com",
     "locked_reason": "Bình Tĩnh Đi Pro Tính Năng YouTube Đang Bảo Trì Hạ Tầng."
   },
   "announcement": {
-    "show": false,
+    "show": true,
     "id": "tb_012_active",
     "title": "👑 THÔNG BÁO TỪ ADMIN",
     "message": "Chào mừng bạn quay trở lại! Hệ thống PHẠM LONG nhạc chuyên nghiệp sẵn sàng phục vụ",
