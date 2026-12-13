@@ -4,6 +4,11 @@
     "floating_icon": "❤️‍🔥",
     "floating_pulse_glow": true
   },
+  "admin_locked_state": {
+    "youtube_enabled": true,
+    "maintenance_mode": false,
+    "notice_marquee": "⚡ AUDIO PRO CHUYÊN NGHIỆP ⚡"
+  },
   "theme_customizer": {
     "neon_border_color": "#FF85C0",
     "gradient_start_color": "#2E0820",
