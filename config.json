@@ -19,7 +19,7 @@
   },
   "audio_engine": {
     "max_gain": 3.0,
-    "bass_boost": false,
+    "bass_boost": false
   },
   "vip_featured_song": {
     "enabled": true,
@@ -40,3 +40,4 @@
     "action_url": "https://phamlong09.store"
   }
 }
+
