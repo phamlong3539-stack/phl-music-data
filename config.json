@@ -4,11 +4,6 @@
     "floating_icon": "❤️‍🔥",
     "floating_pulse_glow": true
   },
-  "admin_locked_state": {
-    "youtube_enabled": true,
-    "maintenance_mode": false,
-    "notice_marquee": "⚡ AUDIO PRO CHUYÊN NGHIỆP ⚡"
-  },
   "theme_customizer": {
     "neon_border_color": "#FF85C0",
     "gradient_start_color": "#2E0820",
@@ -19,7 +14,7 @@
     "header_title": "👑 PHẠM LONG • AUDIO PRO",
     "ticker_announcement": "⚡ AUDIO PRO CHUYÊN NGHIỆP ⚡",
     "admin_button_text": "💬 LIÊN HỆ TELEGRAM ADMIN",
-    "admin_button_url": "https://t.me/1infopdhlong",
+    "admin_button_url": "https://t.me/infopdhlong",
     "footer_copyright": "BẢN QUYỀN ĐỘC QUYỀN PHẠM LONG\nZALO: 0522608620 • TELEGRAM: @PHL0990"
   },
   "audio_engine": {
@@ -38,7 +33,7 @@
   },
   "announcement": {
     "show": true,
-    "id": "tb_01_active",
+    "id": "tb_012_active",
     "title": "👑 THÔNG BÁO TỪ ADMIN",
     "message": "Chào mừng bạn quay trở lại! Hệ thống PHẠM LONG nhạc chuyên nghiệp sẵn sàng phục vụ",
     "button_title": "Bắt đầu nghe",
