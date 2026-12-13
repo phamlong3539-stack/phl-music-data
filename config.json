@@ -21,17 +21,6 @@
     "max_gain": 3.0,
     "bass_boost": false
   },
-  "frame_config": {
-    "enabled": true,
-    "frame_version": "1",
-    "frame_url": "https://github.com/phamlong3539-stack/phl-music-data/blob/main/4C19630F-6FBF-4EB8-8160-580AE1ADE0AE.png",
-    "edge_insets": {
-      "top": -12,
-      "left": -12,
-      "bottom": -12,
-      "right": -12
-    }
-  },
   "vip_featured_song": {
     "enabled": true,
     "title": "Tỳ Bà Khúc",
