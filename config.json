@@ -21,13 +21,24 @@
     "max_gain": 3.0,
     "bass_boost": false
   },
+  "frame_config": {
+    "enabled": false,
+    "frame_version": "off",
+    "frame_url": "",
+    "edge_insets": {
+      "top": -12,
+      "left": -12,
+      "bottom": -12,
+      "right": -12
+    }
+  },
   "vip_featured_song": {
     "enabled": true,
     "title": "Tỳ Bà Khúc",
     "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/tybakhuc.m4a"
   },
   "youtube_module": {
-    "enabled": false,
+    "enabled": true,
     "home_url": "https://m.youtube.com",
     "locked_reason": "Bình Tĩnh Đi Pro Tính Năng YouTube Đang Bảo Trì Hạ Tầng."
   },
@@ -40,4 +51,3 @@
     "action_url": "https://phamlong09.store"
   }
 }
-
