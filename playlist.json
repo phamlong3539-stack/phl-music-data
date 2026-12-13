@@ -5,31 +5,51 @@
       "id": "song_001",
       "title": "🎵 Tinh Vệ Remix",
       "artist": "Đang cập nhật",
-      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Tinhve.mp3"
+      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Tinhve.mp3",
+      "urls": [
+        "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Tinhve.mp3",
+        "https://github.com/phamlong3539-stack/phl-music-data/raw/main/music/Tinhve.mp3"
+      ]
     },
     {
       "id": "song_002",
       "title": "🔥 Lặng Remix",
       "artist": "Đang cập nhật",
-      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/lang.m4a"
+      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/lang.m4a",
+      "urls": [
+        "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/lang.m4a",
+        "https://github.com/phamlong3539-stack/phl-music-data/raw/main/music/lang.m4a"
+      ]
     },
     {
       "id": "song_003",
       "title": "🎧 Tỳ Bà Khúc",
       "artist": "Đang cập nhật",
-      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/tybakhuc.m4a"
+      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/tybakhuc.m4a",
+      "urls": [
+        "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/tybakhuc.m4a",
+        "https://github.com/phamlong3539-stack/phl-music-data/raw/main/music/tybakhuc.m4a"
+      ]
     },
     {
       "id": "song_004",
       "title": "🎶 Quên Rồi",
       "artist": "Đang cập nhật",
-      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Quenroi.m4a"
+      "url": "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Quenroi.m4a",
+      "urls": [
+        "https://raw.githubusercontent.com/phamlong3539-stack/phl-music-data/main/music/Quenroi.m4a",
+        "https://github.com/phamlong3539-stack/phl-music-data/raw/main/music/Quenroi.m4a"
+      ]
     },
     {
       "id": "song_005",
       "title": "🎧 60 Phút Cực Chill",
       "artist": "Đang cập nhật",
-      "url": "https://drive.google.com/uc?export=download&id=1xDXL1fm00Tyi5C465N-xbD205J8W9j4P"
+      "url": "https://drive.google.com/uc?export=download&id=1xDXL1fm00Tyi5C465N-xbD205J8W9j4P",
+      "urls": [
+        "https://drive.google.com/uc?export=download&id=1xDXL1fm00Tyi5C465N-xbD205J8W9j4P",
+        "https://drive.google.com/uc?id=1xDXL1fm00Tyi5C465N-xbD205J8W9j4P&export=download"
+      ]
     }
   ]
 }
